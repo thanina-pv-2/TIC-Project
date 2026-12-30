@@ -1,0 +1,39 @@
+body {
+    background: #F5F7FA;
+    color:#696969;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+
+h1 { color: #00008B; font-size: 32px; margin-top: 50px; margin-bottom: 25px;
+ border-bottom: 2px solid #dce4ec; padding-bottom: 12px;}
+h2 { color: #035096; font-size: 24px; margin-top: 30px; margin-bottom: 15px;}
+h3 { color: #696969; font-size: 24px; margin-top: 20px; margin-bottom: 10px;}
+p  { color: #696969; font-size: 17px; line-height: 1.7; margin-bottom: 18px;}
+.google {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.google-text {flex: 1;}
+
+.google img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.git img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
