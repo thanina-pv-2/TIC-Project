@@ -26,6 +26,7 @@ I did not write the texts included in this project myself. My work was mainly fo
 
 Although the project was supposed to be completed in a group, I decided to work individually because I knew that I would be late in completing my part of the project, and I did not want to delay the rest of the group.
 
+Group Information: This project was completed individually due to my failure to register for a group before the registration deadline. All the work was completed by me.
 ---
 
 **Academic Year:** 2026–2027
